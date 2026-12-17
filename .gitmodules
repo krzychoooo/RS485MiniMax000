@@ -1,0 +1,3 @@
+[submodule "KICAD/libs/ui"]
+	path = KICAD/libs/ui
+	url = https://github.com/krzychoooo/KicadLibrary.git
