@@ -24,3 +24,4 @@ Kicad footprint:
 Kicad pcb:
 <picture><img src="img/RS485MiniMax000_T2.png" style="border: 4px solid grey"></picture>
 <picture><img src="img/RS485MiniMax000_T1.png" style="border: 4px solid grey"></picture>
+<picture><img src="img/RS485MiniMax000_B1.png" style="border: 4px solid grey"></picture>
