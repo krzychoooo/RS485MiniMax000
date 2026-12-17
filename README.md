@@ -1,4 +1,4 @@
-# RS485MiniMax000
+# Isolated module RS485MiniMax000
 
 ## General information about the module.
 
@@ -12,11 +12,13 @@ This module is based on ST485 and TLP2345 chips.
 * If you are mounting the module horizontally, install the vertical connectors J1, J3, J4, and J5.
 * Module dimensions 41.5mm x 28mm
    
-  
 Schematic:   
 <picture><img src="img/sch.PNG" style="border: 4px solid grey"></picture>   
 Real foto:   
-<picture><img src="img/real.png" style="border: 4px solid grey"></picture>   
+<picture><img src="img/real.png" style="border: 4px solid grey"></picture>    
+
+## Kicad library.
+[KICAD](KICAD/)   
 Kicad symbol:   
 <picture><img src="img/symbol.PNG" style="border: 4px solid grey"></picture>   
 Kicad footprint:   
