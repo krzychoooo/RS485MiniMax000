@@ -20,7 +20,7 @@ Real foto:
 <picture><img src="img/real.png" style="border: 4px solid grey"></picture>    
 
 ## Kicad library.
-[KicadLib @ 6d57225](https://github.com)  
+[KicadLibrary](https://github.com/krzychoooo/KicadLibrary)
 Kicad symbol:   
 <picture><img src="img/symbol.PNG" style="border: 4px solid grey"></picture>   
 Kicad footprint:   
